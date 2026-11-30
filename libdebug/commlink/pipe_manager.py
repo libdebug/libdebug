@@ -651,7 +651,7 @@ class PipeManager:
                 ret_data = stream_buffer_data[:match_end_index]
                 buffer.overwrite(stream_buffer_data[match_end_index:])
                 if drop:
-                    ret_data = ret_data[:match_end_index - len(patterns[pattern_found])]
+                    ret_data = ret_data[: match_end_index - len(patterns[pattern_found])]
                 break
 
             if (

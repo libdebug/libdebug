@@ -4,6 +4,7 @@
 # Licensed under the MIT license. See LICENSE file in the project root for details.
 #
 
+
 def find_all_overlapping_occurrences(pattern: bytes, data: bytes, abs_address: int = 0) -> list[int]:
     """Find all overlapping occurrences of a pattern in a data."""
     start = 0
